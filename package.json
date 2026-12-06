@@ -1,0 +1,10 @@
+{
+  "name": "webaudio-step-seq",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Browser-only 16-step drum machine + mono synth (Web Audio), shareable URL patterns and MIDI export",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
